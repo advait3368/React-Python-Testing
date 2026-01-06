@@ -1,0 +1,14 @@
+[
+    { "id": 1, "model": "BMW R1250GS", "type": "adventure", "price": 16500, "year": 2021 },
+    { "id": 2, "model": "BMW S1000RR", "type": "sport", "price": 17500, "year": 2022 },
+    { "id": 3, "model": "Royal Enfield Classic 350", "type": "standard", "price": 2200, "year": 2023 },
+    { "id": 4, "model": "Royal Enfield Interceptor 650", "type": "roadster", "price": 6000, "year": 2022 },
+    { "id": 5, "model": "Triumph Bonneville T120", "type": "classic", "price": 12000, "year": 2021 },
+    { "id": 6, "model": "Triumph Street Triple RS", "type": "naked", "price": 11000, "year": 2023 },
+    { "id": 7, "model": "TVS Apache RTR 200", "type": "sport", "price": 1500, "year": 2022 },
+    { "id": 8, "model": "TVS Ronin", "type": "neo-retro", "price": 2500, "year": 2024 },
+    { "id": 9, "model": "Ducati Panigale V4", "type": "superbike", "price": 28000, "year": 2022 },
+    { "id": 10, "model": "Ducati Monster", "type": "naked", "price": 12000, "year": 2023 },
+    { "id": 11, "model": "Honda NC750X", "type": "adventure", "price": 8300, "year": 2021 },
+    { "id": 12, "model": "Kawasaki Z650", "type": "naked", "price": 7400, "year": 2022 }
+]
